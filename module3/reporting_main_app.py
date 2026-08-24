@@ -67,7 +67,7 @@ st.markdown("""
 
 def load_drift_report():
     """Load the drift report HTML file"""
-    report_path = os.path.join(MODULE3_PATH, "1_drift_report_explicit.html")
+    report_path = os.path.join(BASE_DIR, "1_drift_report_explicit.html")
 
     if os.path.exists(report_path):
         with open(report_path, 'r') as f:
@@ -188,7 +188,7 @@ def main():
         st.code(f"OUTPUTS_PATH: {OUTPUTS_PATH}")
 
         st.markdown("**File Existence:**")
-        report_exists = os.path.exists(os.path.join(MODULE3_PATH, "1_drift_report_explicit.html"))
+        report_exists = os.path.exists(os.path.join(BASE_DIR, "1_drift_report_explicit.html"))
         status_exists = os.path.exists(os.path.join(OUTPUTS_PATH, "drift_status.json"))
 
         st.write(f"📄 Drift Report exists: {report_exists}")
