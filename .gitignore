@@ -1,0 +1,95 @@
+# Python
+*.py[cod]
+*$py.class
+__pycache__/
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.pytest_cache/
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Data files
+*.csv
+*.tsv
+*.dat
+*.data
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.pickle
+*.pkl
+*.joblib
+data/
+inference_data/
+
+# Model files
+*.pth
+*.ckpt
+*.pt
+*.model
+*.weights
+*.pb
+*.onnx
+*.tflite
+models/
+checkpoints/
+
+# Generated outputs
+outputs/
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite
+*.db
+
+# MLflow / Cloudera
+mlruns/
+mlflow-tracking/
+.cdsw/
+.mlflow/
+.experiments/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+__MACOSX/
+
+# Environment / secrets
+.env
+
+# User/system cache
+.bash_history
+.cache/
+.conda/
+.ipython/
+.jupyter/
+.local/
+.npm/
+.nvm/
+.pip/
+.Rprofile
+.Rhistory
+
+
+# Streamlit
+.streamlit/
