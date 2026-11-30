@@ -1,5 +1,7 @@
 # MLOps Banking Lab
 
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fcloudera-labs%2Flab-cai-mlops-banking.svg?type=small)](https://app.fossa.com/projects/git%2Bgithub.com%2Fcloudera-labs%2Flab-cai-mlops-banking?ref=badge_small)
+
 This project builds an end-to-end MLOps pipeline on Cloudera AI using a bank marketing prediction scenario. It demonstrates the complete ML lifecycle: training, deployment, monitoring, drift detection, automated retraining, and production inference with ONNX.
 
 ## Project Overview
