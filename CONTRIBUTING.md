@@ -28,7 +28,7 @@ Run `pre-commit run -a` before submitting changes.
 
 ## Commit Signing
 
-All contributions require signed commits following the Developer Certificate of Origin. Add this line to your commit message:
+All contributions require signed commits following the [Developer Certificate of Origin](https://developercertificate.org/). Add this line to your commit message:
 
 > Signed-off-by: [Your Name] <your.email@example.com>
 
